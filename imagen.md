@@ -1,1 +1,1 @@
-![](https://www.motif.es/7250-imgcate/juego-escalera-loca.jpg)
+![Ejemplo juego de mesa](https://www.motif.es/7250-imgcate/juego-escalera-loca.jpg)
