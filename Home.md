@@ -2,6 +2,8 @@
 
 **# PROYECTO JUEGO DE MESA: ADIVINANZAS**
 
+
+
 **> **POR:****
 * Maria Alejandra Gemade Londoño: diseñador.
 * Claudia Cadavid Góez: documentador, jefe de plataforma.
